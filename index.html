@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PuzzleVerse | Gaming World</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">🧩 PUZZLE<span>VERSE</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+    <button class="sound-btn" onclick="toggleSound()">🔊 Sound</button>
+</header>
+
+<section class="hero" id="home">
+    <video autoplay muted loop playsinline class="bg-video">
+        <source src="https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_25fps.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <p class="tag">WELCOME TO THE ULTIMATE GAMING WORLD</p>
+        <h1>ENTER THE<br><span>PUZZLEVERSE</span></h1>
+        <p>Challenge your brain. Unlock mysteries.<br>Become the ultimate puzzle champion!</p>
+        <a href="#games" class="play-btn">EXPLORE GAMES ➜</a>
+    </div>
+
+    <div class="floating-symbol">✦</div>
+    <div class="floating-symbol second">◇</div>
+</section>
+
+<section class="stats">
+    <div><h2 id="played">0</h2><p>Games Played</p></div>
+    <div><h2 id="points">0</h2><p>Total Points</p></div>
+    <div><h2>03</h2><p>Game Challenges</p></div>
+</section>
+
+<section class="games-section" id="games">
+    <div class="section-heading">
+        <p>CHOOSE YOUR CHALLENGE</p>
+        <h2>EXPLORE THE <span>GAMES</span></h2>
+    </div>
+
+    <div class="game-container">
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1611996575749-79a3a250f948?w=700" alt="Number puzzle">
+            <div class="game-info">
+                <span class="level">LEVEL 01</span>
+                <h3>Number Master</h3>
+                <p>Arrange the numbers in the correct order and test your brain!</p>
+                <button onclick="startNumberGame()">PLAY NOW ↗</button>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=700" alt="Memory gaming">
+            <div class="game-info">
+                <span class="level">LEVEL 02</span>
+                <h3>Memory Match</h3>
+                <p>Remember the cards and find all matching pairs!</p>
+                <button onclick="startMemoryGame()">PLAY NOW ↗</button>
+            </div>
+        </div>
+
+        <div class="game-card">
+            <img src="https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?w=700" alt="Puzzle challenge">
+            <div class="game-info">
+                <span class="level">LEVEL 03</span>
+                <h3>Brain Challenge</h3>
+                <p>Solve tricky riddles and prove your intelligence!</p>
+                <button onclick="startRiddleGame()">PLAY NOW ↗</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="game-area" id="gameArea">
+    <div class="game-top">
+        <h2 id="gameTitle">GAME ARENA</h2>
+        <button onclick="closeGame()">✕ CLOSE</button>
+    </div>
+    <div id="gameContent"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>WHY <span>PUZZLEVERSE?</span></h2>
+    <p>
+        PuzzleVerse is your personal gaming universe.
+        Discover exciting puzzles, challenge your thinking,
+        improve your problem-solving skills and have fun!
+    </p>
+    <div class="about-icons">
+        <div>🧠 <h3>Think Smart</h3></div>
+        <div>⚡ <h3>Play Fast</h3></div>
+        <div>🏆 <h3>Win Big</h3></div>
+    </div>
+</section>
+
+<footer>
+    <h2>PUZZLEVERSE 🧩</h2>
+    <p>One World. Endless Puzzles. Infinite Fun.</p>
+    <p>© 2026 PuzzleVerse | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
